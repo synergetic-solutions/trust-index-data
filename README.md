@@ -20,9 +20,9 @@ Compliance timelines, DNS posture scores, the chain-trust ratio and an organizat
 
 ## API
 
-The directory is also served as JSON under `https://synergetic.solutions/api/trust/`. The [OpenAPI document](https://synergetic.solutions/openapi.json) describes every route.
+The directory is also served as JSON under `https://trust-center-data.synergetic.solutions/api/trust/`. The [OpenAPI document](https://trust-center-data.synergetic.solutions/openapi.json) describes every route.
 
-Free routes: [`/api/trust/index`](https://synergetic.solutions/api/trust/index), `/api/trust/providers`, `/api/trust/frameworks` and `/api/trust/lookup?domain=`.
+Free routes: [`/api/trust/index`](https://trust-center-data.synergetic.solutions/api/trust/index), `/api/trust/providers`, `/api/trust/frameworks` and `/api/trust/lookup?domain=`.
 
 Paid routes, sold per request over [x402](https://www.x402.org/):
 
