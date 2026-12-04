@@ -5971,8 +5971,7 @@
       "ISO 27701",
       "ISO 22301",
       "PCI DSS",
-      "GDPR",
-      "C5"
+      "GDPR"
     ],
     "observedAt": "2026-11-03",
     "trustUrl": "https://trustcenter.ant-intl.com/",
@@ -8314,8 +8313,7 @@
     "name": "Arthrex (United States)",
     "segment": "Healthcare & Life Sciences",
     "frameworks": [
-      "SOC 2",
-      "HIPAA"
+      "SOC 2"
     ],
     "observedAt": "2026-11-03",
     "trustUrl": "https://trust.arthrex.com/",
@@ -9921,8 +9919,7 @@
     "domain": "auditcaddie.com",
     "name": "Auditcaddie",
     "frameworks": [
-      "SOC 2",
-      "ISO 27001"
+      "SOC 2"
     ],
     "observedAt": "2026-11-03",
     "trustUrl": "https://trust.auditcaddie.com/",
@@ -10715,8 +10712,6 @@
     "domain": "auvy.ai",
     "name": "Auvy",
     "frameworks": [
-      "SOC 2",
-      "ISO 27001",
       "GDPR"
     ],
     "observedAt": "2026-11-03",
@@ -11937,8 +11932,6 @@
     "frameworks": [
       "SOC 1",
       "SOC 2",
-      "ISO 27001",
-      "ISO 42001",
       "PCI DSS",
       "EU-US DPF"
     ],
@@ -15507,10 +15500,6 @@
     "domain": "bontsos.com",
     "name": "Bontsos",
     "frameworks": [
-      "SOC 2",
-      "ISO 27001",
-      "HIPAA",
-      "PCI DSS",
       "GDPR",
       "CCPA"
     ],
@@ -16429,12 +16418,9 @@
     "domain": "brickanta.com",
     "name": "Brickanta",
     "frameworks": [
-      "SOC 2",
       "ISO 27001",
-      "HIPAA",
       "GDPR",
-      "EU AI Act",
-      "NIS2"
+      "EU AI Act"
     ],
     "observedAt": "2026-11-03",
     "trustUrl": "https://trust.brickanta.com/",
@@ -30341,14 +30327,10 @@
     "domain": "dataguard.com",
     "name": "Dataguard",
     "frameworks": [
-      "SOC 2",
       "ISO 27001",
       "ISO 27701",
       "ISO 42001",
-      "HIPAA",
-      "PCI DSS",
-      "GDPR",
-      "NIS2"
+      "GDPR"
     ],
     "observedAt": "2026-11-03",
     "trustUrl": "https://trust.dataguard.com/",
@@ -30824,12 +30806,7 @@
     "domain": "dbc1.com",
     "name": "Dbc1",
     "frameworks": [
-      "SOC 2",
-      "ISO 27001",
-      "HIPAA",
-      "PCI DSS",
-      "GDPR",
-      "EU-US DPF"
+      "GDPR"
     ],
     "observedAt": "2026-11-03",
     "trustUrl": "https://trust.dbc1.com/",
@@ -34536,22 +34513,11 @@
     "domain": "drivelock.com",
     "name": "Drivelock",
     "frameworks": [
-      "SOC 2",
       "ISO 27001",
-      "ISO 27017",
-      "ISO 27018",
-      "ISO 27701",
       "ISO 9001",
-      "ISO 22301",
-      "HIPAA",
-      "PCI DSS",
       "GDPR",
-      "CCPA",
       "TISAX",
-      "CSA STAR",
-      "DORA",
-      "NIS2",
-      "C5"
+      "NIS2"
     ],
     "observedAt": "2026-11-03",
     "trustUrl": "https://trust.drivelock.com/",
@@ -35004,7 +34970,6 @@
       "HIPAA",
       "PCI DSS",
       "GDPR",
-      "CCPA",
       "StateRAMP / GovRAMP",
       "CSA STAR"
     ],
@@ -35946,9 +35911,6 @@
     "name": "Edifecs is now Cotiviti",
     "segment": "Healthcare & Life Sciences",
     "frameworks": [
-      "ISO 27001",
-      "HIPAA",
-      "PCI DSS",
       "HITRUST"
     ],
     "observedAt": "2026-11-03",
@@ -37128,9 +37090,7 @@
     "domain": "elyrasystems.com",
     "name": "Elyrasystems",
     "frameworks": [
-      "ISO 27001",
-      "GDPR",
-      "NIS2"
+      "GDPR"
     ],
     "observedAt": "2026-11-03",
     "trustUrl": "https://trust.elyrasystems.com/",
@@ -41300,8 +41260,7 @@
     "frameworks": [
       "ISO 27001",
       "ISO 27701",
-      "GDPR",
-      "C5"
+      "GDPR"
     ],
     "observedAt": "2026-11-03",
     "trustUrl": "https://trust.fellowdigitals.com/",
@@ -43342,9 +43301,6 @@
   {
     "domain": "floyo.ai",
     "name": "Floyo",
-    "frameworks": [
-      "C5"
-    ],
     "observedAt": "2026-11-03",
     "trustUrl": "https://trust.floyo.ai/",
     "evidence": "B",
@@ -54424,8 +54380,7 @@
     "frameworks": [
       "CSA STAR",
       "NIST CSF",
-      "EU-US DPF",
-      "C5"
+      "EU-US DPF"
     ],
     "observedAt": "2026-11-03",
     "trustUrl": "https://trust.hivesilo.com/",
@@ -55198,11 +55153,8 @@
     "domain": "hownow.com",
     "name": "Hownow",
     "frameworks": [
-      "SOC 2",
       "ISO 27001",
       "ISO 9001",
-      "HIPAA",
-      "PCI DSS",
       "GDPR",
       "EU AI Act",
       "NIS2",
@@ -57119,8 +57071,7 @@
     "domain": "impact.com",
     "name": "Impact",
     "frameworks": [
-      "GDPR",
-      "C5"
+      "GDPR"
     ],
     "observedAt": "2026-11-03",
     "trustUrl": "https://trust.impact.com/",
@@ -58345,12 +58296,7 @@
     "domain": "inreha.net",
     "name": "Inreha",
     "frameworks": [
-      "SOC 2",
-      "ISO 27001",
-      "HIPAA",
-      "PCI DSS",
-      "GDPR",
-      "NIS2"
+      "GDPR"
     ],
     "observedAt": "2026-11-03",
     "trustUrl": "https://trust.inreha.net/",
@@ -67496,12 +67442,9 @@
     "domain": "lette.ai",
     "name": "Lette",
     "frameworks": [
-      "SOC 2",
       "ISO 27001",
-      "HIPAA",
       "GDPR",
-      "EU AI Act",
-      "NIS2"
+      "EU AI Act"
     ],
     "observedAt": "2026-11-03",
     "trustUrl": "https://trust.lette.ai/",
@@ -70953,10 +70896,7 @@
       "SOC 2",
       "SOC 3",
       "ISO 27001",
-      "ISO 27701",
-      "HIPAA",
-      "PCI DSS",
-      "GDPR"
+      "PCI DSS"
     ],
     "observedAt": "2026-11-03",
     "trustUrl": "https://trust.magentrix.com/",
@@ -76867,8 +76807,7 @@
     "domain": "mozaik-app.com",
     "name": "Mozaik App",
     "frameworks": [
-      "GDPR",
-      "EU AI Act"
+      "GDPR"
     ],
     "observedAt": "2026-11-03",
     "trustUrl": "https://trust.mozaik-app.com/",
@@ -78026,14 +77965,10 @@
     "domain": "naseej.com",
     "name": "Naseej",
     "frameworks": [
-      "SOC 1",
-      "SOC 2",
-      "SOC 3",
       "ISO 27001",
       "ISO 27017",
       "ISO 27018",
-      "ISO 9001",
-      "CSA STAR"
+      "ISO 9001"
     ],
     "observedAt": "2026-11-03",
     "trustUrl": "https://trustcenter.naseej.com/",
@@ -80281,7 +80216,6 @@
       "ISO 27001",
       "ISO 42001",
       "HIPAA",
-      "PCI DSS",
       "CCPA",
       "EU AI Act"
     ],
@@ -80587,11 +80521,8 @@
     "domain": "noru.tech",
     "name": "Noru",
     "frameworks": [
-      "SOC 2",
       "ISO 27001",
-      "HIPAA",
-      "GDPR",
-      "NIS2"
+      "GDPR"
     ],
     "observedAt": "2026-11-03",
     "trustUrl": "https://trust.noru.tech/",
@@ -83499,8 +83430,7 @@
     "frameworks": [
       "SOC 2",
       "ISO 27001",
-      "GDPR",
-      "C5"
+      "GDPR"
     ],
     "observedAt": "2026-11-03",
     "trustUrl": "https://trust.onyx.security/",
@@ -84051,10 +83981,8 @@
     "domain": "opper.ai",
     "name": "Opper",
     "frameworks": [
-      "SOC 2",
       "ISO 27001",
-      "GDPR",
-      "NIS2"
+      "GDPR"
     ],
     "observedAt": "2026-11-03",
     "trustUrl": "https://trust.opper.ai/",
@@ -84648,13 +84576,7 @@
     "domain": "orbiqhq.com",
     "name": "Orbiqhq",
     "frameworks": [
-      "SOC 2",
-      "ISO 27001",
-      "HIPAA",
-      "PCI DSS",
-      "GDPR",
-      "EU AI Act",
-      "EU-US DPF"
+      "GDPR"
     ],
     "observedAt": "2026-11-03",
     "trustUrl": "https://trustcenter.orbiqhq.com/",
@@ -85116,10 +85038,7 @@
     "domain": "ossus.com",
     "name": "Ossus",
     "frameworks": [
-      "SOC 2",
-      "ISO 27001",
-      "HIPAA",
-      "NIS2"
+      "ISO 27001"
     ],
     "observedAt": "2026-11-03",
     "trustUrl": "https://trust.ossus.com/",
@@ -103475,16 +103394,8 @@
     "domain": "securecloud.de",
     "name": "Securecloud",
     "frameworks": [
-      "SOC 2",
       "ISO 27001",
-      "ISO 27017",
-      "ISO 27018",
-      "ISO 9001",
-      "ISO 14001",
-      "HIPAA",
-      "PCI DSS",
       "GDPR",
-      "TISAX",
       "CIS Controls",
       "DORA",
       "NIS2",
@@ -107264,7 +107175,6 @@
       "PCI DSS",
       "GDPR",
       "CCPA",
-      "FedRAMP",
       "FIPS 140"
     ],
     "observedAt": "2026-11-03",
@@ -107607,7 +107517,6 @@
       "GDPR",
       "CCPA",
       "TISAX",
-      "EU AI Act",
       "Cyber Essentials"
     ],
     "observedAt": "2026-11-03",
@@ -131689,12 +131598,8 @@
     "domain": "willo.video",
     "name": "Willo",
     "frameworks": [
-      "SOC 2",
       "ISO 27001",
-      "HIPAA",
-      "PCI DSS",
-      "GDPR",
-      "EU-US DPF"
+      "GDPR"
     ],
     "observedAt": "2026-11-03",
     "trustUrl": "https://trust.willo.video/",
@@ -132053,7 +131958,6 @@
       "GDPR",
       "CCPA",
       "CPRA",
-      "FedRAMP",
       "EU-US DPF"
     ],
     "observedAt": "2026-11-03",
