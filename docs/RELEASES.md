@@ -4,6 +4,13 @@ One entry per release of `data/open/trust-index-open.json`, newest first. The re
 
 <!-- releases:start -->
 
+## 2026-12-08
+
+- Release branch `release/2026-12-08`.
+- 10,359 records (evidence A 9,405, B 938, C 16); organizations with a trust center (A+B): 10,343; publicly advertising ≥1 framework: 7,460.
+- Domains discovered: 15,518; 5,159 discovery candidates (tier D) kept private.
+- Added 193, dropped 21.
+
 ## 2026-12-04
 
 - Release branch `release/2026-12-04`.
