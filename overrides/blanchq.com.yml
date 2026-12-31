@@ -1,0 +1,11 @@
+# The company moved its trust page from trust.blanchq.com, which now redirects to
+# its homepage. The homepage links to the new page.
+domain: blanchq.com
+trustUrl: https://www.blanchq.com/trust
+name: Blanc
+segment: Privacy & GRC
+frameworks: [SOC 2]
+evidence: https://www.blanchq.com/trust
+source: https://www.blanchq.com/
+method: hand-verified
+verifiedAt: "2026-12-31"

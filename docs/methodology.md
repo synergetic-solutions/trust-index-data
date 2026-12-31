@@ -106,6 +106,8 @@ The site's [what changed](https://synergetic.solutions/resources/trust-center-di
 
 Corrections are welcome and are verified against public evidence before publication: use the [correction form](https://github.com/synergetic-solutions/trust-index-data/issues/new/choose), citing the public page that shows the corrected value. Claims of compliance that are not publicly verifiable are not published; the fastest way to update your profile is to publish the claim on your trust center, and the next refresh will pick it up.
 
+When a company moves its trust page to an address on its own site that our automated checks do not recognize as a trust center, we check the page by hand and link to it. The page is still read at each refresh, and the listing ends if the page goes away.
+
 ## About this dataset
 
 Profiles refresh monthly from an automated pipeline; corrections deploy when they are verified and merged. Coverage and enrichment expand with each refresh, and every release publishes [what changed](https://synergetic.solutions/resources/trust-center-directory/changes/), including how much of any movement is measurement rather than market. Each profile records the date of the release in which its published content last changed; a refresh that finds the same content, or cannot read the trust center, leaves that date alone.
