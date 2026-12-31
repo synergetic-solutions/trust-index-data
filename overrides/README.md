@@ -16,6 +16,10 @@ founded, industry, summary, summarySource, firstObserved, hiring`. Everything
 else in the file (`evidence`, `method`, `verifiedAt`, `issue`) is provenance
 and is ignored by the merge.
 
+`trustUrl: https://<domain>/<path>` points a record at a trust page on the
+company's own site, checked by hand. The page must still be readable at each
+refresh; a URL on any other domain is ignored.
+
 `acceptRedirect: <registered domain>` records a review decision. A trust
 center that redirects to another registered domain is held as a tier-D
 candidate until someone checks it, so an acquirer's trust center is never
