@@ -4,7 +4,6 @@ domain: blanchq.com
 trustUrl: https://www.blanchq.com/trust
 name: Blanc
 segment: Privacy & GRC
-frameworks: [SOC 2]
 evidence: https://www.blanchq.com/trust
 source: https://www.blanchq.com/
 method: hand-verified
